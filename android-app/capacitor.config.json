@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.captioncraft",
+  "appName": "CaptionCraft",
+  "webDir": "www",
+  "backgroundColor": "#0A0A12",
+  "android": {
+    "allowMixedContent": false
+  }
+}
